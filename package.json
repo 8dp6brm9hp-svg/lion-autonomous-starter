@@ -1,0 +1,11 @@
+{
+  "name": "lion-autonomous-starter",
+  "version": "1.0.0",
+  "description": "Safe-by-default autonomous agent starter for Base. LION pre-wired as the mandatory pre-pay / pre-trade gate (vets every x402 seller + guards every token, fail-closed). Fork it.",
+  "type": "module",
+  "scripts": { "start": "tsx agent.ts" },
+  "dependencies": { "lion-x402-guard": "^1.1.0", "x402-fetch": "^0.4.0", "viem": "^2.21.0" },
+  "devDependencies": { "tsx": "^4.19.0", "typescript": "^5.6.0" },
+  "keywords": ["x402", "base", "usdc", "ai-agent", "autonomous", "agent-starter", "template", "safety", "lion", "agent-commerce"],
+  "license": "MIT"
+}

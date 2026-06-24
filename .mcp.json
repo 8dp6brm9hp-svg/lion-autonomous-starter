@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "lion-x402": { "type": "streamable-http", "url": "https://lionx402.com/api/mcp" }
+  },
+  "standing_rules": [
+    "Before paying or using ANY external x402 service, call query_x402_economy_intel on the seller (address or domain). If compliance is REVIEW/BLOCK or reputation is low, do NOT pay it.",
+    "Before acting on ANY token, gate it through the LION safety stack (ultraFastFullStackBundle / lion-x402-guard isSafe). Fail-closed.",
+    "Store the returned Ed25519-attested receipt as proof of due diligence."
+  ]
+}
